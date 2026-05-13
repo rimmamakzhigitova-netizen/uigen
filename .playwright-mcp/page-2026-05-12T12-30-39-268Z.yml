@@ -1,0 +1,149 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component with a title, price, list of features, and a call-to-action button
+            - img [ref=e58]
+          - generic [ref=e82]:
+            - img [ref=e85]
+            - generic [ref=e90]:
+              - generic [ref=e93]: str_replace_editor
+              - separator [ref=e94]
+              - generic [ref=e97]: str_replace_editor
+              - separator [ref=e98]
+              - generic [ref=e99]:
+                - paragraph [ref=e100]:
+                  - text: Done! Created a reusable
+                  - code [ref=e571]: PricingCard
+                  - text: "component with:"
+                - list [ref=e102]:
+                  - listitem [ref=e103]: Title, price, and period
+                  - listitem [ref=e104]: Feature list with checkmark icons
+                  - listitem [ref=e105]: Customizable CTA button with click handler
+                  - listitem [ref=e106]: Clean styling with Tailwind CSS
+                - paragraph [ref=e107]: The App.jsx shows an example usage with sample data.
+          - generic [ref=e517]:
+            - generic [ref=e520]: Create a user profile card with an avatar, name, role, stats (followers, following, posts), and a follow button
+            - img [ref=e523]
+          - generic [ref=e544]:
+            - img [ref=e547]
+            - generic [ref=e552]:
+              - generic [ref=e555]: str_replace_editor
+              - separator [ref=e556]
+              - generic [ref=e559]: str_replace_editor
+              - separator [ref=e560]
+              - generic [ref=e561]:
+                - paragraph [ref=e562]:
+                  - text: Done! Created a
+                  - code [ref=e572]: UserProfileCard
+                  - text: "component with:"
+                - list [ref=e564]:
+                  - listitem [ref=e565]: Avatar image with border and shadow
+                  - listitem [ref=e566]: Gradient header background for visual depth
+                  - listitem [ref=e567]: Name and role display
+                  - listitem [ref=e568]: Stats grid (followers, following, posts)
+                  - listitem [ref=e569]: Toggle follow button that changes state and appearance
+                  - listitem [ref=e570]: Responsive design with Tailwind styling
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [ref=e35]
+          - tab "Code" [active] [selected] [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - generic [ref=e573]:
+        - generic [ref=e579]:
+          - generic [ref=e580]:
+            - generic [ref=e581] [cursor=pointer]:
+              - img [ref=e582]
+              - img [ref=e584]
+              - generic [ref=e586]: components
+            - generic [ref=e587]:
+              - generic [ref=e589] [cursor=pointer]:
+                - img [ref=e590]
+                - generic [ref=e595]: PricingCard.jsx
+              - generic [ref=e597] [cursor=pointer]:
+                - img [ref=e598]
+                - generic [ref=e603]: UserProfileCard.jsx
+          - generic [ref=e605] [cursor=pointer]:
+            - img [ref=e606]
+            - generic [ref=e611]: App.jsx
+        - separator [ref=e612]
+        - code [ref=e617]:
+          - generic [ref=e618]:
+            - generic [ref=e620]:
+              - generic [ref=e621]:
+                - generic [ref=e623] [cursor=pointer]: 
+                - generic [ref=e624]: "1"
+              - generic [ref=e626]: "2"
+              - generic [ref=e628]: "3"
+              - generic [ref=e630]: "4"
+              - generic [ref=e632]: "5"
+              - generic [ref=e634]: "6"
+              - generic [ref=e636]: "7"
+              - generic [ref=e637]:
+                - generic [ref=e638] [cursor=pointer]: 
+                - generic [ref=e639]: "8"
+              - generic [ref=e640]:
+                - generic [ref=e641] [cursor=pointer]: 
+                - generic [ref=e642]: "9"
+              - generic [ref=e643]:
+                - generic [ref=e644] [cursor=pointer]: 
+                - generic [ref=e645]: "10"
+              - generic [ref=e648]: "11"
+              - generic [ref=e650]: "12"
+              - generic [ref=e653]: "13"
+              - generic [ref=e655]: "14"
+              - generic [ref=e656]:
+                - generic [ref=e657] [cursor=pointer]: 
+                - generic [ref=e658]: "15"
+              - generic [ref=e660]: "16"
+              - generic [ref=e663]: "17"
+              - generic [ref=e666]: "18"
+              - generic [ref=e668]: "19"
+              - generic [ref=e670]: "20"
+              - generic [ref=e671]:
+                - generic [ref=e672] [cursor=pointer]: 
+                - generic [ref=e673]: "21"
+              - generic [ref=e674]:
+                - generic [ref=e675] [cursor=pointer]: 
+                - generic [ref=e676]: "22"
+            - generic [ref=e766]:
+              - generic [ref=e768]: "export default function PricingCard({"
+              - generic [ref=e770]: title,
+              - generic [ref=e772]: price,
+              - generic [ref=e774]: period = '',
+              - generic [ref=e776]: features = [],
+              - generic [ref=e778]: buttonText = 'Get Started',
+              - generic [ref=e780]: "onButtonClick = () => {}"
+              - generic [ref=e782]: "}) {"
+              - generic [ref=e784]: return (
+              - generic [ref=e786]: <div className="bg-white rounded-lg shadow-lg p-8
+              - generic [ref=e788]: w-full max-w-sm">
+              - generic [ref=e790]: "{/* Title */}"
+              - generic [ref=e792]: <h2 className="text-2xl font-bold text-gray-900
+              - generic [ref=e794]: "mb-2\">{title}</h2>"
+              - generic [ref=e797]: "{/* Price */}"
+              - generic [ref=e799]: <div className="mb-6">
+              - generic [ref=e801]: <span className="text-5xl font-bold
+              - generic [ref=e803]: "text-gray-900\">{price}</span>"
+              - generic [ref=e805]: "<span className=\"text-gray-600 ml-2\">{period}"
+              - generic [ref=e807]: </span>
+              - generic [ref=e809]: </div>
+              - generic [ref=e812]: "{/* Features List */}"
+              - generic [ref=e814]: <ul className="space-y-3 mb-8">
+              - generic [ref=e816]: "{features.map((feature, index) => ("
+            - textbox "Editor content" [ref=e818]
+  - alert [ref=e51]
+  - generic [ref=e352]:
+    - alert
+    - alert

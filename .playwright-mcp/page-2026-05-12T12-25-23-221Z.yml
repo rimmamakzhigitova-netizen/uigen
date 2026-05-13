@@ -1,0 +1,123 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component with a title, price, list of features, and a call-to-action button
+            - img [ref=e58]
+          - generic [ref=e82]:
+            - img [ref=e85]
+            - generic [ref=e90]:
+              - generic [ref=e93]: str_replace_editor
+              - separator [ref=e94]
+              - generic [ref=e97]: str_replace_editor
+              - separator [ref=e98]
+              - generic [ref=e99]:
+                - paragraph [ref=e100]:
+                  - text: Done! Created a reusable
+                  - code [ref=e353]: PricingCard
+                  - text: "component with:"
+                - list [ref=e102]:
+                  - listitem [ref=e103]: Title, price, and period
+                  - listitem [ref=e104]: Feature list with checkmark icons
+                  - listitem [ref=e105]: Customizable CTA button with click handler
+                  - listitem [ref=e106]: Clean styling with Tailwind CSS
+                - paragraph [ref=e107]: The App.jsx shows an example usage with sample data.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [ref=e35]
+          - tab "Code" [selected] [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - generic [ref=e109]:
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - generic [ref=e117] [cursor=pointer]:
+              - img [ref=e118]
+              - img [ref=e120]
+              - generic [ref=e122]: components
+            - generic [ref=e125] [cursor=pointer]:
+              - img [ref=e126]
+              - generic [ref=e131]: PricingCard.jsx
+          - generic [ref=e133] [cursor=pointer]:
+            - img [ref=e134]
+            - generic [ref=e139]: App.jsx
+        - separator [ref=e140]
+        - code [ref=e145]:
+          - generic [ref=e146]:
+            - generic [ref=e148]:
+              - generic [ref=e354]:
+                - generic [ref=e355] [cursor=pointer]: 
+                - generic [ref=e356]: "1"
+              - generic [ref=e153]: "2"
+              - generic [ref=e358]: "3"
+              - generic [ref=e360]: "4"
+              - generic [ref=e362]: "5"
+              - generic [ref=e364]: "6"
+              - generic [ref=e168]: "7"
+              - generic [ref=e365]:
+                - generic [ref=e366] [cursor=pointer]: 
+                - generic [ref=e367]: "8"
+              - generic [ref=e368]:
+                - generic [ref=e369] [cursor=pointer]: 
+                - generic [ref=e370]: "9"
+              - generic [ref=e371]:
+                - generic [ref=e372] [cursor=pointer]: 
+                - generic [ref=e373]: "10"
+              - generic [ref=e177]: "11"
+              - generic [ref=e179]: "12"
+              - generic [ref=e181]: "13"
+              - generic [ref=e183]: "14"
+              - generic [ref=e374]:
+                - generic [ref=e375] [cursor=pointer]: 
+                - generic [ref=e376]: "15"
+              - generic [ref=e187]: "16"
+              - generic [ref=e189]: "17"
+              - generic [ref=e191]: "18"
+              - generic [ref=e194]: "19"
+              - generic [ref=e382]: "20"
+              - generic [ref=e383]:
+                - generic [ref=e384] [cursor=pointer]: 
+                - generic [ref=e385]: "21"
+              - generic [ref=e386]:
+                - generic [ref=e387] [cursor=pointer]: 
+                - generic [ref=e388]: "22"
+            - generic [ref=e301]:
+              - generic [ref=e461]: "export default function PricingCard({"
+              - generic [ref=e463]: title,
+              - generic [ref=e465]: price,
+              - generic [ref=e467]: period = '',
+              - generic [ref=e469]: features = [],
+              - generic [ref=e471]: buttonText = 'Get Started',
+              - generic [ref=e473]: "onButtonClick = () => {}"
+              - generic [ref=e475]: "}) {"
+              - generic [ref=e477]: return (
+              - generic [ref=e479]: <div className="bg-white rounded-lg shadow-lg p-8
+              - generic [ref=e481]: "{/* Title */}"
+              - generic [ref=e483]: <h2 className="text-2xl font-bold text-gray-900
+              - generic [ref=e486]: "{/* Price */}"
+              - generic [ref=e488]: <div className="mb-6">
+              - generic [ref=e490]: <span className="text-5xl font-bold
+              - generic [ref=e492]: "<span className=\"text-gray-600 ml-2\">{period}"
+              - generic [ref=e494]: </div>
+              - generic [ref=e497]: w-full max-w-sm">
+              - generic [ref=e499]: "mb-2\">{title}</h2>"
+              - generic [ref=e501]: "text-gray-900\">{price}</span>"
+              - generic [ref=e503]: </span>
+              - generic [ref=e505]: "{/* Features List */}"
+              - generic [ref=e507]: <ul className="space-y-3 mb-8">
+              - generic [ref=e509]: "{features.map((feature, index) => ("
+            - textbox "Editor content" [ref=e351]
+  - alert [ref=e51]
+  - generic [ref=e352]:
+    - alert
+    - alert

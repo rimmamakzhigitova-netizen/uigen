@@ -1,0 +1,82 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component with a title, price, list of features, and a call-to-action button
+            - img [ref=e58]
+          - generic [ref=e82]:
+            - img [ref=e85]
+            - generic [ref=e90]:
+              - generic [ref=e93]: str_replace_editor
+              - separator [ref=e94]
+              - generic [ref=e97]: str_replace_editor
+              - separator [ref=e98]
+              - generic [ref=e99]:
+                - paragraph [ref=e100]:
+                  - text: Done! Created a reusable
+                  - code [ref=e543]: PricingCard
+                  - text: "component with:"
+                - list [ref=e102]:
+                  - listitem [ref=e103]: Title, price, and period
+                  - listitem [ref=e104]: Feature list with checkmark icons
+                  - listitem [ref=e105]: Customizable CTA button with click handler
+                  - listitem [ref=e106]: Clean styling with Tailwind CSS
+                - paragraph [ref=e107]: The App.jsx shows an example usage with sample data.
+          - generic [ref=e517]:
+            - generic [ref=e520]: Create a user profile card with an avatar, name, role, stats (followers, following, posts), and a follow button
+            - img [ref=e523]
+          - generic [ref=e544]:
+            - img [ref=e547]
+            - generic [ref=e552]:
+              - generic [ref=e555]: str_replace_editor
+              - separator [ref=e556]
+              - generic [ref=e559]: str_replace_editor
+              - separator [ref=e560]
+              - generic [ref=e561]:
+                - paragraph [ref=e562]:
+                  - text: Done! Created a
+                  - code [ref=e563]: UserProfileCard
+                  - text: "component with:"
+                - list [ref=e564]:
+                  - listitem [ref=e565]: Avatar image with border and shadow
+                  - listitem [ref=e566]: Gradient header background for visual depth
+                  - listitem [ref=e567]: Name and role display
+                  - listitem [ref=e568]: Stats grid (followers, following, posts)
+                  - listitem [ref=e569]: Toggle follow button that changes state and appearance
+                  - listitem [ref=e570]: Responsive design with Tailwind styling
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [selected] [ref=e35]
+          - tab "Code" [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - iframe [ref=e515]:
+        - generic [ref=f3e6]:
+          - img "Sarah Anderson" [ref=f3e8]
+          - heading "Sarah Anderson" [level=2] [ref=f3e9]
+          - paragraph [ref=f3e10]: Product Designer
+          - generic [ref=f3e11]:
+            - generic [ref=f3e12]:
+              - paragraph [ref=f3e13]: 2,840
+              - paragraph [ref=f3e14]: Followers
+            - generic [ref=f3e15]:
+              - paragraph [ref=f3e16]: "342"
+              - paragraph [ref=f3e17]: Following
+            - generic [ref=f3e18]:
+              - paragraph [ref=f3e19]: "156"
+              - paragraph [ref=f3e20]: Posts
+          - button "Follow" [ref=f3e21] [cursor=pointer]
+  - alert [ref=e51]
+  - generic [ref=e352]:
+    - alert
+    - alert

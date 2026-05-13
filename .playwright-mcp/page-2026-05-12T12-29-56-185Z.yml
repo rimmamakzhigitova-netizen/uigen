@@ -1,0 +1,65 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component with a title, price, list of features, and a call-to-action button
+            - img [ref=e58]
+          - generic [ref=e82]:
+            - img [ref=e85]
+            - generic [ref=e90]:
+              - generic [ref=e93]: str_replace_editor
+              - separator [ref=e94]
+              - generic [ref=e97]: str_replace_editor
+              - separator [ref=e98]
+              - generic [ref=e99]:
+                - paragraph [ref=e100]:
+                  - text: Done! Created a reusable
+                  - code [ref=e511]: PricingCard
+                  - text: "component with:"
+                - list [ref=e102]:
+                  - listitem [ref=e103]: Title, price, and period
+                  - listitem [ref=e104]: Feature list with checkmark icons
+                  - listitem [ref=e105]: Customizable CTA button with click handler
+                  - listitem [ref=e106]: Clean styling with Tailwind CSS
+                - paragraph [ref=e107]: The App.jsx shows an example usage with sample data.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [active] [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [selected] [ref=e35]
+          - tab "Code" [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - iframe [ref=e515]:
+        - generic [ref=f3e4]:
+          - heading "Professional" [level=2] [ref=f3e5]
+          - generic [ref=f3e6]: $29/month
+          - list [ref=f3e7]:
+            - listitem [ref=f3e8]:
+              - img [ref=f3e9]
+              - text: Up to 100 projects
+            - listitem [ref=f3e11]:
+              - img [ref=f3e12]
+              - text: Advanced analytics
+            - listitem [ref=f3e14]:
+              - img [ref=f3e15]
+              - text: Priority support
+            - listitem [ref=f3e17]:
+              - img [ref=f3e18]
+              - text: Custom integrations
+            - listitem [ref=f3e20]:
+              - img [ref=f3e21]
+              - text: API access
+          - button "Get Started" [ref=f3e23] [cursor=pointer]
+  - alert [ref=e51]
+  - generic [ref=e352]:
+    - alert
+    - alert

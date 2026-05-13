@@ -1,0 +1,145 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component with a title, price, list of features, and a call-to-action button
+            - img [ref=e58]
+          - generic [ref=e82]:
+            - img [ref=e85]
+            - generic [ref=e90]:
+              - generic [ref=e93]: str_replace_editor
+              - separator [ref=e94]
+              - generic [ref=e97]: str_replace_editor
+              - separator [ref=e98]
+              - generic [ref=e99]:
+                - paragraph [ref=e100]:
+                  - text: Done! Created a reusable
+                  - code [ref=e819]: PricingCard
+                  - text: "component with:"
+                - list [ref=e102]:
+                  - listitem [ref=e103]: Title, price, and period
+                  - listitem [ref=e104]: Feature list with checkmark icons
+                  - listitem [ref=e105]: Customizable CTA button with click handler
+                  - listitem [ref=e106]: Clean styling with Tailwind CSS
+                - paragraph [ref=e107]: The App.jsx shows an example usage with sample data.
+          - generic [ref=e517]:
+            - generic [ref=e520]: Create a user profile card with an avatar, name, role, stats (followers, following, posts), and a follow button
+            - img [ref=e523]
+          - generic [ref=e544]:
+            - img [ref=e547]
+            - generic [ref=e552]:
+              - generic [ref=e555]: str_replace_editor
+              - separator [ref=e556]
+              - generic [ref=e559]: str_replace_editor
+              - separator [ref=e560]
+              - generic [ref=e561]:
+                - paragraph [ref=e562]:
+                  - text: Done! Created a
+                  - code [ref=e820]: UserProfileCard
+                  - text: "component with:"
+                - list [ref=e564]:
+                  - listitem [ref=e565]: Avatar image with border and shadow
+                  - listitem [ref=e566]: Gradient header background for visual depth
+                  - listitem [ref=e567]: Name and role display
+                  - listitem [ref=e568]: Stats grid (followers, following, posts)
+                  - listitem [ref=e569]: Toggle follow button that changes state and appearance
+                  - listitem [ref=e570]: Responsive design with Tailwind styling
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [ref=e35]
+          - tab "Code" [selected] [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - generic [ref=e573]:
+        - generic [ref=e579]:
+          - generic [ref=e580]:
+            - generic [ref=e581] [cursor=pointer]:
+              - img [ref=e582]
+              - img [ref=e584]
+              - generic [ref=e586]: components
+            - generic [ref=e587]:
+              - generic [ref=e589] [cursor=pointer]:
+                - img [ref=e590]
+                - generic [ref=e595]: PricingCard.jsx
+              - generic [ref=e597] [cursor=pointer]:
+                - img [ref=e598]
+                - generic [ref=e603]: UserProfileCard.jsx
+          - generic [ref=e605] [cursor=pointer]:
+            - img [ref=e606]
+            - generic [ref=e611]: App.jsx
+        - separator [ref=e612]
+        - code [ref=e617]:
+          - generic [ref=e618]:
+            - generic [ref=e620]:
+              - generic [ref=e822]: "1"
+              - generic [ref=e626]: "2"
+              - generic [ref=e823]:
+                - generic [ref=e824] [cursor=pointer]: 
+                - generic [ref=e825]: "3"
+              - generic [ref=e630]: "4"
+              - generic [ref=e632]: "5"
+              - generic [ref=e634]: "6"
+              - generic [ref=e636]: "7"
+              - generic [ref=e827]: "8"
+              - generic [ref=e829]: "9"
+              - generic [ref=e831]: "10"
+              - generic [ref=e648]: "11"
+              - generic [ref=e832]:
+                - generic [ref=e833] [cursor=pointer]: 
+                - generic [ref=e834]: "12"
+              - generic [ref=e653]: "13"
+              - generic [ref=e655]: "14"
+              - generic [ref=e835]:
+                - generic [ref=e836] [cursor=pointer]: 
+                - generic [ref=e837]: "15"
+              - generic [ref=e660]: "16"
+              - generic [ref=e663]: "17"
+              - generic [ref=e666]: "18"
+              - generic [ref=e668]: "19"
+              - generic [ref=e838]:
+                - generic [ref=e839] [cursor=pointer]: 
+                - generic [ref=e840]: "20"
+              - generic [ref=e842]:
+                - generic [ref=e843] [cursor=pointer]: 
+                - generic [ref=e844]: "21"
+              - generic [ref=e847]: "22"
+              - generic [ref=e849]: "23"
+            - generic [ref=e766]:
+              - generic [ref=e900]: "import { useState } from 'react';"
+              - generic [ref=e903]: "export default function UserProfileCard({"
+              - generic [ref=e905]: avatar,
+              - generic [ref=e907]: name,
+              - generic [ref=e909]: role,
+              - generic [ref=e911]: followers = 0,
+              - generic [ref=e913]: following = 0,
+              - generic [ref=e915]: posts = 0,
+              - generic [ref=e917]: isFollowing = false,
+              - generic [ref=e919]: "onFollowClick = () => {}"
+              - generic [ref=e921]: "}) {"
+              - generic [ref=e923]: const [followed, setFollowed] = useState
+              - generic [ref=e926]: "const handleFollowClick = () => {"
+              - generic [ref=e928]: setFollowed(!followed);
+              - generic [ref=e930]: onFollowClick();
+              - generic [ref=e932]: "};"
+              - generic [ref=e934]: return (
+              - generic [ref=e936]: (isFollowing);
+              - generic [ref=e938]: <div className="bg-white rounded-xl shadow-lg
+              - generic [ref=e940]: overflow-hidden w-full max-w-sm">
+              - generic [ref=e942]: "{/* Header Background */}"
+              - generic [ref=e944]: <div className="h-24 bg-gradient-to-r
+              - generic [ref=e946]: from-blue-500 to-indigo-600"></div>
+            - textbox "Editor content" [ref=e818]: "}"
+  - alert [ref=e51]
+  - generic [ref=e352]:
+    - alert
+    - alert
